@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(g++ -std=c++17 -O2 test_fill.cpp src/framebuffer.cpp src/draw_line.cpp src/fill.cpp -o test_fill.exe -lfreeglut -lopengl32 -lglu32)",
+      "Bash(./test_fill.exe)",
+      "Bash(g++ -std=c++17 -O2 test_fill3.cpp src/framebuffer.cpp src/draw_line.cpp -o test_fill3.exe -lfreeglut -lopengl32 -lglu32)",
+      "Bash(./test_fill3.exe)"
+    ]
+  }
+}
